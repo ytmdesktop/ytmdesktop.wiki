@@ -229,6 +229,18 @@ Request Body (`playQueueIndex`)
   "data": Number // Between 0 and Array.concat(queue.items, queue.automixItems) length
 }
 ```
+Request Body (`toggleLike`)
+```js
+{
+  "command": "toggleLike"
+}
+```
+Request Body (`toggleDislike`)
+```js
+{
+  "command": "toggleDislike"
+}
+```
 
 # Socket.IO
 A Socket.IO server is provided for real time updates to the state and is the preferred method of receiving state updates. The REST API has ratelimits to discourage querying it for real time state purposes.
