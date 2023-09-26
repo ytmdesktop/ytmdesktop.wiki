@@ -30,7 +30,7 @@ Requests a code to exchange for a valid token.
 
 Request Body
 - `appId`: Must be all lowercase with only alphanumeric characters, no spaces and between 2 and 32 characters
-- `appName`: Must match be between 2 and 48 characters\
+- `appName`: Must be between 2 and 48 characters
 - `appVersion`: Must be semantic versioning compatible
 
 ```js
@@ -228,3 +228,49 @@ Request Body (`playQueueIndex`)
   "data": Number // Between 0 and Array.concat(queue.items, queue.automixItems) length
 }
 ```
+
+# Socket.IO
+A Socket.IO server is provided for real time updates to the state and is the preferred method of receiving state updates. The REST API has ratelimits to discourage querying it for real time state purposes.
+
+The Socket.IO server is accessible via `/api/v1/realtime`.
+
+## Connecting
+To connect successfully to this Socket.IO server you must use the IPv4 address* and specify websocket only transport in your client. You must also specify your authorization token in the client config
+```js
+{
+  // ...config
+  "transports": ["websocket"],
+  "auth": {
+    "token": "YOUR_TOKEN"
+  }
+  // ...config
+}
+```
+
+_* Some operating systems, such as Windows, may use an IPv6 address for `localhost`. This would result in a connection failure as the server is not listening on the IPv6 address._
+
+## Events
+### state-update
+Sent anytime the internal state store is updated.
+
+Event Arguments
+- `state`: Object (Refer to the Response Body of [GET /state](#get-state))
+
+### playlist-created
+Sent anytime a playlist is created by the user.
+
+Event Arguments
+- `playlist`:
+```js
+{
+  "id": String,
+  "title": String
+}
+```
+
+
+### playlist-delete
+Sent anytime a playlist is deleted by the user.
+
+Event Arguments
+- `playlistId`: string
