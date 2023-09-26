@@ -168,6 +168,12 @@ Request Body (`pause`)
 Request Body (`volumeUp`)
 ```js
 {
+  "command": "volumeUp"
+}
+```
+Request Body (`volumeDown`)
+```js
+{
   "command": "volumeDown"
 }
 ```
