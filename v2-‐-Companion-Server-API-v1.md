@@ -110,21 +110,22 @@ Response Body
       "repeatMode": -1 | 0 | 1 | 2, // -1 Unknown, 0 None, 1 All, 2 One
       "selectedItemIndex": Number
     } | null,
-    "video": {
-      "author": String,
-      "channelId": String,
-      "title": String,
-      "thumbnails": [
-        {
-          "url": String,
-          "width": Number,
-          "height": Number
-        }
-      ],
-      "durationSeconds": Number,
-      "id": String
-    } | null,
-    "playlistId": String // This property could be an ephemeral radio queue, an album, a single song album, a users playlist. It can also change from song to song within a queue.
+  },
+  "video": {
+    "author": String,
+    "channelId": String,
+    "title": String,
+    "thumbnails": [
+      {
+        "url": String,
+        "width": Number,
+        "height": Number
+      }
+    ],
+    "durationSeconds": Number,
+    "id": String
+  } | null,
+  "playlistId": String // This property could be an ephemeral radio queue, an album, a single song album, a users playlist. It can also change from song to song within a queue.
 }
 ```
 ***
