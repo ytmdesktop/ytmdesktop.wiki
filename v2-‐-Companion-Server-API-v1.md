@@ -219,7 +219,7 @@ Request Body (`repeatMode`)
 ```js
 {
   "command": "repeatMode",
-  "data": -1 | 0 | 1 | 2 // -1 Unknown, 0 None, 1 All, 2 One
+  "data": 0 | 1 | 2 // 0 None, 1 All, 2 One
 }
 ```
 Request Body (`shuffle`)
