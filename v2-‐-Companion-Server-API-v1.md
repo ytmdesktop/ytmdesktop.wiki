@@ -117,7 +117,7 @@ Response Body
     "title": String,
     "album": String | null, // album can be missing from songs
     "albumId": String | null, // albumId can be missing from songs
-    "likeStatus": (-1 | 0 | 1 | 2) | NULL, // -1 Unknown, 0 Dislike, 1 Indifferent, 2 Like
+    "likeStatus": (-1 | 0 | 1 | 2) | null, // -1 Unknown, 0 Dislike, 1 Indifferent, 2 Like
     "thumbnails": [
       {
         "url": String,
