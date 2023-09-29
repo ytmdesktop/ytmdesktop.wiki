@@ -51,7 +51,7 @@ Response Body
 ```
 ***
 ### POST /auth/request
-> :warning: User interaction is required for this request and will time out after 5 minutes. That means this request may take up to 5 minutes to respond.
+> :warning: User interaction is required for this request and will time out after 30 seconds. That means this request may take up to 30 seconds to respond.
 
 Exchanges a code for a valid token.
 
