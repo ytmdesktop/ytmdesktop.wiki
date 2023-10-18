@@ -5,6 +5,22 @@ The API is accessible at `http://localhost:9863/api/v1`.
 
 ***
 
+## Metadata
+There is a public endpoint that does not require [Authentication](#authentication) and provides data about the application and available API versions. This endpoint must not be prefixed with `/api/v{VERSION}`.
+
+### GET /metadata
+Returns metadata about the application and its available API versions.
+
+Response Body
+```js
+{
+  "appVersion": "2.0.0",
+  "apiVersions": [
+    "v1"
+  ]
+}
+```
+
 ## Authentication
 The Companion Server API requires authentication and any clients wishing to interact with it must authenticate with it. To get started with authentication you must [request a code](#post-authrequestcode) which will later be [exchanged for a token](#post-authrequest).
 
