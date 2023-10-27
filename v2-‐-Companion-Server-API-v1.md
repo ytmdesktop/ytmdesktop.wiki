@@ -103,6 +103,8 @@ Response Body
   "player": {
     "trackState": -1 | 0 | 1 | 2, // -1 Unknown, 0 Paused, 1 Playing, 2 Buffering
     "videoProgress": Number,
+    "volume": Number,
+    "adPlaying": Boolean, // While true, the state reflects the current song that is being disrupted by an ad. Ad metadata is never provided
     "queue": {
       "autoplay": Boolean,
       "items": [
