@@ -16,7 +16,6 @@ Returns metadata about the application and its available API versions.
 Response Body
 ```js
 {
-  "appVersion": "2.0.0",
   "apiVersions": [
     "v1"
   ]
