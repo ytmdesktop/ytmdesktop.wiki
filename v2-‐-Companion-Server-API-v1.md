@@ -9,9 +9,7 @@ The API is accessible at `http://localhost:9863/api/v1`.
 There is a public endpoint that does not require [Authentication](#authentication) and provides data about the application and available API versions. This endpoint must not be prefixed with `/api/v{VERSION}`.
 
 ### GET /metadata
-> :warning: This endpoint is not finalized yet. Data here is not reliable and may change.
-
-Returns metadata about the application and its available API versions.
+Returns metadata about the application and its available API versions. You can use this to quickly determine what API versions are available in the application.
 
 Response Body
 ```js
