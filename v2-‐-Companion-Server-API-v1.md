@@ -143,7 +143,11 @@ Response Body
       }
     ],
     "durationSeconds": Number,
-    "id": String
+    "id": String,
+    // Properties below were introduced in version >= 2.0.6
+    "isLive": Boolean | null,
+    "videoType": (-1 | 0 | 1 | 2 | 3) | null, // -1 Unknown, 0 Audio, 1 Video, 2 Uploaded, 3 Podcast
+    "metadataFilled": Boolean | null // Indicates that the album, title, thumbnails, and other metadata for this song is filled completely. YTM initially fills this data with possibly incomplete data and this property becomes true when the data is now filled and accurate.
   } | null,
   "playlistId": String // This property could be an ephemeral radio queue, an album, a single song album, a users playlist. It can also change from song to song within a queue.
 }
@@ -265,6 +269,17 @@ Request Body (`toggleDislike`)
 ```js
 {
   "command": "toggleDislike"
+}
+```
+Request Body (`changeVideo`)
+> ⚠️ One of videoId, playlistId, or both MUST be in the request or it will fail
+```js
+{
+  "command": "changeVideo",
+  "data": {
+    "videoId": String | null,
+    "playlistId": String | null
+  }
 }
 ```
 
