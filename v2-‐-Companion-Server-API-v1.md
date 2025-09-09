@@ -1,3 +1,5 @@
+# A more friendly documentation site is available [here](https://ytmdesktop.github.io/developer/companion-server/getting-started.html)
+
 # Companion Server API v1
 This documentation applies to version 2.0.0 and higher of YouTube Music Desktop App.
 
@@ -323,7 +325,7 @@ Event Arguments
 ```
 
 
-### playlist-delete
+### playlist-deleted
 Sent anytime a playlist is deleted by the user.
 
 Event Arguments
